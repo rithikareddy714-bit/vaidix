@@ -978,7 +978,8 @@ function SymptomScreen({ language, t }) {
         method: "POST",
         headers: { "api-subscription-key": SARVAM_KEY, "Content-Type": "application/json" },
         body: JSON.stringify({
-          model: "sarvam-m",
+          model: "sarvam-30b",
+          reasoning_effort: "low",
           messages: [
            { role: "system", content: `You are VaidiX, a compassionate AI health assistant for rural India. 
               CRITICAL INSTRUCTION: You MUST reply ONLY in ${
